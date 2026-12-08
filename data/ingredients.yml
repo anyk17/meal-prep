@@ -236,6 +236,13 @@ onion:
   kind: other
   shelf_life: fresh
 
+leek:
+  display: "Puerro"
+  unit: g
+  section: vegetable
+  kind: other
+  shelf_life: fresh
+
 avocado:
   display: "Aguacate"
   unit: g
@@ -504,6 +511,27 @@ fresh_cheese:
 
 soy_sauce:
   display: "Salsa de soya"
+  unit: ml
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+canned_tomatoes:
+  display: "Tomates en lata"
+  unit: g
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+worcestershire_sauce:
+  display: "Salsa inglesa"
+  unit: ml
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+red_wine:
+  display: "Vino tinto"
   unit: ml
   section: condiment
   kind: other

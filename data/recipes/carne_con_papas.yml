@@ -1,0 +1,54 @@
+id: carne_con_papas
+name: "Carne con papas"
+meal_types: [lunch]
+
+tags:
+  primary_protein: beef
+
+carbs:
+  strategy: fixed
+  default: potato
+
+ingredients:
+  - item: beef
+    role: protein
+    qty: "@portion"
+    notes: "Carne de res en cubos para guisar"
+
+  - item: leek
+    role: veg
+    qty_g: 40
+
+  - item: onion
+    role: veg
+    qty_g: 40
+
+  - item: carrot
+    role: veg
+    qty_g: 60
+
+  - item: garlic
+    role: veg
+    qty_g: 5
+
+  - item: worcestershire_sauce
+    role: condiment
+    qty_ml: 5
+
+  - item: canned_tomatoes
+    role: veg
+    qty_g: 100
+
+  - item: red_wine
+    role: other
+    qty_ml: 50
+
+  - item: thyme
+    role: herb
+    qty_g: 1
+
+  - item: parsley
+    role: herb
+    qty_g: 5
+
+notes: "Dorar la carne y sofreír el puerro, la cebolla, la zanahoria y el ajo. Añadir el vino tinto, los tomates en lata, la salsa inglesa y el tomillo. Cocinar a fuego lento hasta que la carne esté tierna. Agregar la papa en cubos hacia el final y terminar con perejil."
