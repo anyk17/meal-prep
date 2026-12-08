@@ -38,6 +38,13 @@ pork:
   shelf_life: long_lasting
   notes: "Bondiola u otros cortes"
 
+pork_ribs:
+  display: "Costilla de cerdo"
+  unit: g
+  section: protein
+  kind: protein
+  shelf_life: long_lasting
+
 fish_salmon:
   display: "Salmón"
   unit: g
@@ -267,6 +274,13 @@ red_onion:
 
 green_onion:
   display: "Cebolla larga"
+  unit: g
+  section: vegetable
+  kind: other
+  shelf_life: fresh
+
+chives:
+  display: "Cebollín"
   unit: g
   section: vegetable
   kind: other
@@ -536,6 +550,27 @@ worcestershire_sauce:
   section: condiment
   kind: other
   shelf_life: long_lasting
+
+mustard:
+  display: "Mostaza"
+  unit: g
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+liquid_smoke:
+  display: "Salsa de humo"
+  unit: ml
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+pineapple_pulp:
+  display: "Pulpa de piña"
+  unit: g
+  section: condiment
+  kind: other
+  shelf_life: fresh
 
 red_wine:
   display: "Vino tinto"

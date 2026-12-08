@@ -1,0 +1,55 @@
+id: costillas_en_salsa_bbq
+name: "Costillas en salsa BBQ"
+meal_types: [lunch]
+
+tags:
+  primary_protein: pork
+
+carbs:
+  strategy: none
+
+ingredients:
+  - item: pork_ribs
+    role: protein
+    qty: "@portion"
+    notes: "Costilla cruda con hueso."
+
+  - item: garlic
+    role: veg
+    qty_g: 5
+
+  - item: onion
+    role: veg
+    qty_g: 40
+
+  - item: celery
+    role: veg
+    qty_g: 20
+
+  - item: mustard
+    role: condiment
+    qty_g: 5
+
+  - item: worcestershire_sauce
+    role: condiment
+    qty_ml: 5
+
+  - item: soy_sauce
+    role: condiment
+    qty_ml: 5
+
+  - item: liquid_smoke
+    role: condiment
+    qty_ml: 1
+
+  - item: pineapple_pulp
+    role: other
+    qty_g: 60
+
+  - item: tomato_paste
+    role: condiment
+    qty_g: 20
+
+  - item: chives
+    role: garnish
+    qty_g: 5
