@@ -328,6 +328,13 @@ broccoli:
   kind: other
   shelf_life: fresh
 
+bean_sprouts:
+  display: "Raíces chinas"
+  unit: g
+  section: vegetable
+  kind: other
+  shelf_life: fresh
+
 celery:
   display: "Apio"
   unit: g

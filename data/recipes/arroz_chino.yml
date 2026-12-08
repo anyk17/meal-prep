@@ -48,6 +48,10 @@ ingredients:
     role: veg
     qty_g: 20
 
+  - item: bean_sprouts
+    role: veg
+    qty_g: 50
+
   - item: neutral_oil
     role: fat
     qty_ml: 7.5
