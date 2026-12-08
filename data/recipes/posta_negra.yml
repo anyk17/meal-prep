@@ -1,0 +1,56 @@
+id: posta_negra
+name: "Posta negra"
+meal_types: [lunch]
+
+tags:
+  primary_protein: beef
+
+carbs:
+  strategy: optional
+  allowed: [rice, potato, yuca, platano_verde, platano_maduro, arepa, corn, pasta]
+  default: rice
+
+ingredients:
+  - item: beef_posta
+    role: protein
+    qty: "@portion"
+
+  - item: tomato
+    role: veg
+    qty_g: 80
+
+  - item: bell_pepper
+    role: veg
+    qty_g: 40
+
+  - item: onion
+    role: veg
+    qty_g: 50
+
+  - item: garlic
+    role: veg
+    qty_g: 5
+
+  - item: worcestershire_sauce
+    role: condiment
+    qty_ml: 5
+
+  - item: mustard
+    role: condiment
+    qty_g: 5
+
+  - item: burnt_sugar_syrup
+    role: condiment
+    qty_ml: 10
+
+  - item: panela
+    role: condiment
+    qty_g: 10
+
+  - item: dark_cola
+    role: other
+    qty_ml: 100
+
+  - item: bay_leaf
+    role: spice
+    qty_units: 1

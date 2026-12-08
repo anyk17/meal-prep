@@ -30,6 +30,13 @@ liver:
   shelf_life: long_lasting
   notes: "Higado de res"
 
+beef_posta:
+  display: "Posta de res"
+  unit: g
+  section: protein
+  kind: protein
+  shelf_life: long_lasting
+
 pork:
   display: "Cerdo"
   unit: g
@@ -604,6 +611,20 @@ mayonnaise:
   display: "Mayonesa"
   unit: g
   section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+burnt_sugar_syrup:
+  display: "Dulce quemado"
+  unit: ml
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
+dark_cola:
+  display: "Cola oscura"
+  unit: ml
+  section: other
   kind: other
   shelf_life: long_lasting
 

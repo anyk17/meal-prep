@@ -5,8 +5,6 @@
 # Basic seasonings and spices
 - salt
 - pepper
-- bay_leaf
-- thyme
 - rosemary
 - basil
 - cilantro
@@ -17,12 +15,9 @@
 - sesame_oil
 
 # Basic aromatics (if always in stock)
-- garlic
-- onion
 - green_onion
 
 # Condiments (if always in stock)
 - soy_sauce
-- lemon
 
 # Note: Adjust this list based on what you actually keep stocked at home

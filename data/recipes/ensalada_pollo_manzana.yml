@@ -44,6 +44,10 @@ ingredients:
     role: condiment
     qty_g: 40
 
+  - item: mustard
+    role: condiment
+    qty_g: 5
+
   - item: heavy_cream
     role: dairy
     qty_ml: 30
