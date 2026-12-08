@@ -118,6 +118,35 @@ potato:
   default_qty_g: 120
   max_times_week: 5
 
+potato_criolla:
+  display: "Papa criolla"
+  unit: g
+  section: carb
+  kind: carb
+  shelf_life: fresh
+
+potato_capira:
+  display: "Papa capira"
+  unit: g
+  section: carb
+  kind: carb
+  shelf_life: fresh
+  default_qty_g: 120
+
+potato_nevada:
+  display: "Papa nevada"
+  unit: g
+  section: carb
+  kind: carb
+  shelf_life: fresh
+
+corn_on_the_cob:
+  display: "Mazorca"
+  unit: units
+  section: carb
+  kind: carb
+  shelf_life: fresh
+
 platano_verde:
   display: "Plátano verde"
   unit: g
@@ -529,9 +558,23 @@ achiote:
   kind: other
   shelf_life: long_lasting
 
+capers:
+  display: "Alcaparras"
+  unit: g
+  section: condiment
+  kind: other
+  shelf_life: long_lasting
+
 # ============================================================================
 # HERBS & SPICES
 # ============================================================================
+
+dried_guasca:
+  display: "Guasca seca"
+  unit: g
+  section: spice
+  kind: other
+  shelf_life: long_lasting
 
 bay_leaf:
   display: "Laurel"

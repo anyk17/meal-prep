@@ -1,0 +1,50 @@
+id: ajiaco
+name: "Ajiaco"
+meal_types: [lunch]
+
+tags:
+  primary_protein: chicken
+
+carbs:
+  strategy: fixed
+  default: potato_capira
+
+ingredients:
+  - item: chicken
+    role: protein
+    qty: "@portion"
+    notes: "Pechuga para desmechar"
+
+  - item: potato_criolla
+    role: other
+    qty_g: 60
+
+  - item: potato_nevada
+    role: other
+    qty_g: 60
+
+  - item: corn_on_the_cob
+    role: other
+    qty_units: 0.5
+
+  - item: onion
+    role: veg
+    qty_g: 30
+
+  - item: cilantro
+    role: herb
+    qty_g: 5
+
+  - item: dried_guasca
+    role: herb
+    qty_g: 2
+
+  - item: heavy_cream
+    role: dairy
+    qty_ml: 20
+
+  - item: capers
+    role: condiment
+    qty_g: 10
+
+notes: "Cocinar el pollo con la cebolla, el cilantro y la mazorca. Desmechar el pollo y cocinar las tres papas en el caldo hasta que la papa criolla empiece a deshacerse. Añadir la guasca seca al final y servir con crema de leche y alcaparras."
