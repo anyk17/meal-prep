@@ -6,7 +6,9 @@ tags:
   primary_protein: pork
 
 carbs:
-  strategy: none
+  strategy: optional
+  allowed: [rice, potato, yuca, platano_verde, platano_maduro, arepa, corn, pasta]
+  default: potato
 
 ingredients:
   - item: pork_ribs
